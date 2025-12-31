@@ -1,0 +1,7 @@
+{
+  "name": "Lihyati - Premium Beard Care",
+  "description": "A high-conversion Arabic landing page for Lihyati beard oil, featuring product details, benefits, and an AI-powered beard growth consultant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
